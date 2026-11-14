@@ -126,7 +126,6 @@ Manueller Test auf Gerät/Emulator wenn Layout-kritisch.
 | Datei                    | Was ändern                                             |
 | ------------------------ | ------------------------------------------------------ |
 | `TASKS.md`               | Phase als ✅ markieren                                 |
-| `PROJECT_STATUS.md`      | Neue Elemente in "Was existiert", Checks aktualisieren |
 | `docs/CURRENT_STATUS.md` | Aktive Phase und nächsten Schritt updaten              |
 
 ### Mindestchecks
@@ -304,8 +303,8 @@ Leistungsnachweise ändern.
 
 ### Dateien lesen
 
-- `Lager_Schulzeit_Ausbauplan/phasen/29_CURRICULUM.md` und
-  `phasen/30_SCHUL_PERSISTENZ.md` — Scope und Persistenzvertrag
+- `Lager_Schulzeit_Ausbauplan/archiv/29_CURRICULUM.md` und
+  `archiv/30_SCHUL_PERSISTENZ.md` — Scope und Persistenzvertrag
 - `docs/DATA_MODEL.md`, `docs/PRIVACY_CONTEXT.md` — Daten- und Datenschutzregeln
 - `lib/core/domain/curriculum_registry.dart` und `curriculum_unit.dart`
 - `lib/core/school/` — Modelle, Speicher und `SchoolEntryCoordinator`

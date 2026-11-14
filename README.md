@@ -116,7 +116,7 @@ Android-Cloud-Backup und Gerätetransfer sind für die App deaktiviert.
 | `docs/VALIDATION_MATRIX.md`   | Prüfkommandos pro Änderungstyp                |
 | `docs/DATA_MODEL.md`          | Datenmodell, Storage und Persistenzregeln     |
 | `docs/UI_UX_SPEC.md`          | UI-/UX-Regeln und visuelle Vorgaben           |
-| `docs/PRODUCT_CONCEPT.md`     | Historisches Produktkonzept, keine Roadmap    |
+| `docs/archiv/`                | Historische Konzepte und Pläne, keine Anweisung |
 
 Tool-spezifische Dateien wie `CLAUDE.md`, `CODEX.md`, `GEMINI.md`,
 `opencode.json`, Cursor- und Copilot-Regeln bleiben bewusst dünn und verweisen

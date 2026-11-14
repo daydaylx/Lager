@@ -36,7 +36,7 @@ Die Phasen 28–33 bilden den ersten zusammenhängenden Entwicklungsblock. Danac
 - `00_ZIEL_UND_NICHTZIELE.md` – Produktgrenzen
 - `01_ROADMAP.md` – Gesamtfahrplan
 - `architektur/` – Zielarchitektur, Datenmodell und Migration
-- `phasen/` – detaillierte Phasen 28–41
+- `phasen/` – detaillierte Phasen 34–41 (28–33 erledigt: `archiv/`)
 - `tests/` – Abnahme-, Integrations- und Regressionstests
-- `agent/` – direkt nutzbarer Arbeitsauftrag für Phase 28–33
+- `agent/` – Handoff-Vorlage; `archiv/` – erledigte Phasen 28–33 und deren Arbeitsauftrag
 - `research/` – fachliche Quellen und Annahmen

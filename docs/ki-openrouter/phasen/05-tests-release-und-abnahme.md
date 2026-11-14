@@ -86,9 +86,9 @@ Die Integration ist nicht releasefähig, wenn einer dieser Punkte zutrifft:
 - Manueller Android-Test ist mit Datum, Gerät und Ergebnis dokumentiert.
 - OpenRouter-Nutzung ist auf Modell und Budget begrenzt.
 - Keine Secrets oder privaten APKs wurden veröffentlicht.
-- `TASKS.md`, `PROJECT_STATUS.md` und `docs/CURRENT_STATUS.md` entsprechen dem
+- `TASKS.md` und `docs/CURRENT_STATUS.md` entsprechen dem
   nachgewiesenen Stand.
-- Documentation Freshness Check ist vollständig.
+- Betroffene Doku ist aktuell.
 
 ## Übergabeformat
 

@@ -15,12 +15,9 @@
 - [ ] `flutter build apk --debug` — erfolgreich (bei Storage/Android/Release-Bezug)
 - [ ] Manueller Android-Test, falls relevant (siehe `docs/QA_*_CHECKLIST.md`)
 
-## Documentation Freshness Check
+## Dokumentation
 
-- [ ] README geprüft
-- [ ] AGENTS / Context Packs geprüft
-- [ ] TASKS / CURRENT_STATUS geprüft
-- [ ] keine Doku-Änderung nötig / Doku aktualisiert
+- [ ] keine Doku-Änderung nötig / `TASKS.md`, `docs/CURRENT_STATUS.md` oder `DECISIONS.md` aktualisiert (nur bei Anlass, siehe `AGENTS.md`)
 
 ## Risk Check
 

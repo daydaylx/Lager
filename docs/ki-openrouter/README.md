@@ -25,8 +25,8 @@ Die Umsetzung beginnt erst nach einem ausdrücklichen `Go`.
 4. Kein API-Schlüssel, Request-Inhalt oder Modelloutput in Git oder Logs.
 5. Der lokale `DailyReportGenerator` bleibt jederzeit funktionsfähig und ist der
    verbindliche Fallback.
-6. Eine Phase gilt erst nach ihren Abschlusskriterien und dem Documentation
-   Freshness Check als erledigt.
+6. Eine Phase gilt erst nach ihren Abschlusskriterien und aktualisierter
+   betroffener Doku als erledigt.
 
 ## Vor Phase 1 festzulegen
 

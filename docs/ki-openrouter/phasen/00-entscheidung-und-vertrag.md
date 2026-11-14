@@ -74,7 +74,7 @@ Modell, Structured Outputs und ZDR. Dokumentiere das Prüfdatum.
 - Der lokale Fallback und das Verhalten ohne Schlüssel sind dokumentiert.
 - Alte pauschale „keine KI“-Aussagen sind entweder korrekt eingegrenzt oder
   nachvollziehbar als frühere Entscheidung erhalten.
-- Documentation Freshness Check ist vollständig.
+- Betroffene Doku ist aktuell.
 
 ## Übergabe
 

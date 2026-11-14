@@ -3,6 +3,8 @@
 Dieses Dokument gilt für **alle** Coding-Agenten: Claude Code, Codex CLI,
 Gemini CLI, OpenCode, Cursor, Kilo Code, Copilot und ähnliche Tools.
 Tool-spezifische Dateien bleiben dünne Verweise auf diese kanonischen Regeln.
+Dokumentation folgt dem globalen Standard `~/g/agenten/DOKUMENTATIONSSTANDARD.md`;
+dieses Projekt ergänzt ihn nur um die Angaben unten.
 
 ---
 
@@ -14,28 +16,15 @@ Sie ist keine offizielle Anwendung und hat kein Backend.
 
 ---
 
-## Pflichtlektüre vor der Arbeit
+## Einstieg
 
-**Immer lesen** (minimaler Pflichtkontext):
+**Immer lesen:** `TASKS.md` (aktuelle Phase, offene Aufgaben) und `docs/CURRENT_STATUS.md` (aktiver Stand, nächster Schritt).
 
-| Dokument                 | Inhalt                                         |
-| ------------------------ | ---------------------------------------------- |
-| `TASKS.md`               | Aktuelle Phase und offene Aufgaben             |
-| `docs/CURRENT_STATUS.md` | Aktiver Stand, letzte Checks, nächster Schritt |
+**Bei Bedarf:** `docs/AGENT_CONTEXT_PACKS.md` (Mindestkontext je Aufgabentyp; Aufrufer, Tests und Konfigurationen zusätzlich lesen),
+`docs/CODEMAP.md` (Pfade), `docs/DATA_MODEL.md` (Persistenz), `docs/UI_UX_SPEC.md` (UI), `docs/PRIVACY_CONTEXT.md` (Datenschutz),
+`docs/VALIDATION_MATRIX.md` (welche Checks wann), `DECISIONS.md` (vor Architektur- oder Scope-Fragen).
 
-**Dann:** `docs/AGENT_CONTEXT_PACKS.md` öffnen und das passende Context Pack zur Aufgabe wählen.
-Context Packs sind **Mindestkontext**, keine abschließenden Dateilisten. Direkte
-Abhängigkeiten, Aufrufer, Tests und ausführbare Konfigurationen müssen zusätzlich
-gelesen werden, wenn sie für eine sichere Änderung relevant sind.
-
-**Nur bei konkretem Bedarf** (nicht pauschal):
-
-| Dokument             | Wann nötig                                  |
-| -------------------- | ------------------------------------------- |
-| `docs/CODEMAP.md`    | Orientierung zu Pfaden und Einstiegspunkten |
-| `docs/DATA_MODEL.md` | Datenmodell, Enums, Persistenzregeln        |
-| `docs/UI_UX_SPEC.md` | UI-/Design-Fragen                           |
-| `DECISIONS.md`       | Vor Architektur- oder Scope-Fragen          |
+**Archiv (nicht als Anweisung verwenden):** `docs/archiv/` und `Lager_Schulzeit_Ausbauplan/archiv/`; Verlauf steht in Git.
 
 ---
 
@@ -73,7 +62,7 @@ Die einzige Quelle für aktive Phase und offene Aufgaben ist `TASKS.md`.
 5. **Keine Dependencies ohne Grund.** Pakete nur hinzufügen wenn konkret benötigt.
 6. **UI/UX respektieren.** Material 3, Bottom Navigation, große Touchflächen, kein Web-App-Feel.
 7. **Analyze nach jeder Dart-Änderung.** 0 Issues ist Pflicht.
-8. **Docs aktuell halten.** Nach Phase-Abschluss `PROJECT_STATUS.md`, `TASKS.md` und `docs/CURRENT_STATUS.md` aktualisieren.
+8. **Doku nur bei Anlass.** Nach Phase-Abschluss `TASKS.md` und `docs/CURRENT_STATUS.md` aktualisieren (Stand und nächster Schritt, keine Chronik); Entscheidungen nach `DECISIONS.md`. Sonst siehe Abschnitt „Dokumentation“.
 9. **Fremde Änderungen schützen.** Bestehende uncommittete Änderungen nie
    verwerfen, überschreiben oder ungefragt in den eigenen Scope aufnehmen.
 10. **Git-Aktionen nur auf Auftrag.** Nicht ungefragt committen, pushen, resetten,
@@ -87,27 +76,20 @@ Die einzige Quelle für aktive Phase und offene Aufgaben ist `TASKS.md`.
 
 ## Pull Requests und Übergaben
 
-- Änderungen laufen über Pull Requests gegen `main`. Die CI (`Flutter CI`,
-  siehe `.github/workflows/flutter-ci.yml`) prüft `flutter analyze`,
-  `flutter test` und den Debug-APK-Build — sie muss grün sein.
-- Beim Erstellen/Überschreiben eines PR wird das Pflichttemplate
-  `.github/pull_request_template.md` automatisch eingeblendet: Summary,
-  Validation, Documentation Freshness Check und Risk Check sind auszufüllen.
-- Übergaben an den nächsten Agenten folgen `docs/AGENT_HANDOFF_TEMPLATE.md`
-  (kurz: Aufgabe, Dateien, Tests, Risiken, Doku-Check, nächster Schritt).
+- Änderungen laufen über Pull Requests gegen `main`. Die CI (`Flutter CI`, `.github/workflows/flutter-ci.yml`) prüft `flutter analyze`, `flutter test` und den Debug-APK-Build und muss grün sein.
+- Das PR-Template (`.github/pull_request_template.md`) enthält Summary, Validation und Risk Check.
+- Übergabe an den nächsten Agenten kurz: Ziel, Zustand, Änderungen, Prüfungen, Offenes, Risiken (`docs/AGENT_HANDOFF_TEMPLATE.md`).
 
 ---
 
-## Documentation Freshness Rule
+## Dokumentation
 
-Vor jeder Übergabe prüfen, ob die Änderung Doku oder Agenten-Kontext berührt, und nur dann aktualisieren:
+- Nur aktualisieren bei: neuer Entscheidung, schwer rekonstruierbarer Erkenntnis, nachweislich falscher Doku, geänderten Build-/Test-Befehlen, Nicht-Zielen, Datenschutz-/Berechtigungs-/Signing-Besonderheiten oder Phasenabschluss. Bestehendes korrigieren statt neue Dateien anlegen.
+- Nicht dokumentieren: Funktionen, Dateilisten, Testlisten oder Chroniken, die Code, Tests oder Git zeigen.
+- Kein „Documentation Freshness Check“ als Pflicht in Übergaben oder PRs.
+- Tool-Dateien (`CLAUDE.md`, `GEMINI.md`, `CODEX.md`, `opencode.json`, `.cursor/rules/agents.mdc`, `.github/copilot-instructions.md`) bleiben dünne Verweise.
 
-- **Aktualisieren bei:** geänderten Setup-/Build-/Test-Befehlen, Struktur oder wichtigen Pfaden, Architektur oder Datenmodell, UI/Navigation, Persistenz und Export, Datenschutz/Berechtigungen/Secrets, CI/Release, Agenten-Workflow oder Nicht-Zielen, Status oder abgeschlossener Arbeit, Entscheidungen, die als ADR in `DECISIONS.md` gehören.
-- **Nicht aktualisieren bei:** kleinen internen Details, bereits korrekter Doku oder Dopplung einer anderen kanonischen Quelle. Doku kompakt halten, nichts „der Vollständigkeit halber“ ergänzen.
-- **Welche Dateien:** nur vorhandene und betroffene. Kandidaten sind `README.md`, die Tool-Dateien (`CLAUDE.md`, `GEMINI.md`, `CODEX.md`, `opencode.json`, `.cursor/rules/agents.mdc`, `.github/copilot-instructions.md`), `docs/*` (u. a. `CODEMAP`, `AGENT_CONTEXT_PACKS`, `CURRENT_STATUS`, `VALIDATION_MATRIX`, `UI_UX_SPEC`, `DATA_MODEL`, `PRIVACY_CONTEXT`, `QA_REMINDER_CHECKLIST`), `DECISIONS.md`, `PROJECT_STATUS.md`, `TASKS.md`.
-- **Handoff:** Jede Übergabe enthält den Abschnitt „Documentation Freshness Check“ mit Ergebnis `No documentation update needed`, `Documentation updated` oder `Documentation update still required`. Vorlage: `docs/AGENT_HANDOFF_TEMPLATE.md`.
-
-**Quelle der Wahrheit bei Widerspruch** (von oben nach unten): Code → Build-/Konfigurationsdateien → Skripte → CI-Workflows → `AGENTS.md` → `docs/` → tool-spezifische Dateien. Tool-Dateien bleiben dünn und duplizieren keine langen Inhalte aus `AGENTS.md` oder `docs/`.
+**Quelle der Wahrheit bei Widerspruch** (oben nach unten): Code → Build-/Konfigurationsdateien → Skripte → CI-Workflows → `AGENTS.md` → `docs/` → Tool-Dateien. Ursache des Widerspruchs klären; verbindliche Anforderungen nicht verwerfen, nur weil sie noch nicht umgesetzt sind.
 
 ---
 

@@ -207,7 +207,6 @@ Mindestens prüfen und gegebenenfalls aktualisieren:
 - `README.md`
 - `DECISIONS.md`
 - `TASKS.md`
-- `PROJECT_STATUS.md`
 - `docs/CURRENT_STATUS.md`
 - `docs/CODEMAP.md`
 - `docs/AGENT_CONTEXT_PACKS.md`
