@@ -67,7 +67,6 @@ waren nach dem Umbau erfolgreich.
   - `lib/features/today/today_entry_draft.dart` — DailyEntry-Entwurf für Validierung, Speichern und Berichtsvorschau
   - `lib/features/today/widgets/` — extrahierte UI-Bausteine: `DayStatusCard`, `SaveBar`, `AreaCarousel` (+ `AreaGrid`-Fallback), `DayTypeSelector`, `SpecialFlagsAndNoteSection`, `ActivitySection`, `ActivityPickerSection`, `ReportCard`
   - `lib/features/week/week_screen.dart` — Wochenliste, Tagesstatus, Zusammenfassung und kopierbare Berichte
-  - `lib/features/week/widgets/week_dot_strip.dart` — Mo–So-Punkt-Leiste für Wochenfortschritt statt Prozentbalken
   - `lib/features/templates/templates_screen.dart` — Vorlagenverwaltung mit Suche und Bottom Sheet
   - `lib/features/profile/profile_screen.dart` — Profil-Orchestrierung, Datenverwaltung, Export/Delete und Section-Wiring
   - `lib/features/profile/profile_reminder_controller.dart` — Reminder laden/speichern, Berechtigung, Rollback und Edit-Regeln

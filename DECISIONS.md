@@ -73,7 +73,7 @@ gezieltem Bearbeiten. Das bleibt lokaler `setState`-UI-State und verändert wede
 
 **Phase 26: UX-Quick-Wins-Scope (2026-Q3) — additive Verbesserungen statt Flow-Redesign**
 
-Die in `.agent/plans/current-plan.md` dokumentierte UX-Analyse identifizierte
+Die damalige UX-Analyse (Plan-Datei `.agent/plans/current-plan.md`, nicht mehr im Repo) identifizierte
 etwa 15 Themen in zwei Clustern: Quick Wins (Inkonsistenzen wie
 „Schritt 2 von 4" hardcodiert, fehlender Schritt-Indikator, Suchfeld-
 Sichtbarkeit) und UX-Lücken (Pull-to-Refresh nur auf Woche,

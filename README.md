@@ -54,6 +54,8 @@ lassen sich über `FLUTTER_BIN`, `JAVA_HOME` und `ANDROID_SDK_ROOT` vorgeben.
 Die Android-SDK-Lizenzen wurden für diese lokale Arbeitskopie akzeptiert. Der
 gesamte Ordner `.tooling/` ist git-ignoriert und wird nicht eingecheckt.
 
+**Stand 20.11.2026:** `.tooling/` ist auf diesem Rechner nicht mehr vorhanden, und `flutter`, `dart`, `java` und das Android-SDK liegen nicht im PATH. `flutter run`, `scripts/verify.sh` und Android-Builds laufen erst, nachdem die Toolchain wie oben wieder eingerichtet wurde (nur nach Rücksprache; Installation nicht ohne Freigabe).
+
 Zielplattform: Android. iOS wird nicht aktiv unterstützt.
 
 ### Optionale private Berichtsnachbearbeitung
